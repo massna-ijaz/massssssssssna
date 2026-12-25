@@ -7,10 +7,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, TypeScript, JavaScript, Django, FastAPI, Next.js, React, Tailwind, LangChain, LangGraph, CrewAI, Qdrant, PostgreSQL, Supabase, Docker, Jupyter"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 916 commits, 6 PRs, 0 issues, 0 stars, 17 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 952 commits, 6 PRs, 0 issues, 0 stars, 18 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: PLpgSQL 25%, Python 25%, TypeScript 24%, JavaScript 17%, HTML 6%, CSS 3%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="939 contributions in the last year. Current streak 2 days, longest streak 15 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="976 contributions in the last year. Current streak 2 days, longest streak 15 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
@@ -19,6 +19,8 @@
 
 <a href="https://github.com/massssssssssna/Academic-Research-Assistant-Hybrid-RAG-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Hybrid RAG Assistant: Research chatbot that answers from your PDFs and CSVs and cites its sources. Python"></picture></a>
 <a href="https://github.com/massssssssssna/graph-rag-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Graph RAG Explorer: Builds a knowledge graph from PDFs and answers questions by traversing it. Python"></picture></a>
+
+<a href="https://github.com/massssssssssna/massna-laptop-store"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Massna Laptop Store: Laptop store with brand pages, specs, cart and checkout that saves orders to a database. JavaScript"></picture></a>
 
 <a href="https://github.com/massssssssssna"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="32%" alt="GitHub"></picture></a>
 <a href="https://www.linkedin.com/in/massna-ijaz-ba7278398/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="32%" alt="LinkedIn"></picture></a>
