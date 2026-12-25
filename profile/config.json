@@ -146,6 +146,17 @@
         "Express",
         "MongoDB"
       ]
+    },
+    {
+      "name": "Wren byTech Store",
+      "url": "https://github.com/massssssssssna/wren-bytech-laptop-store",
+      "description": "Laptop store with cart, checkout, EmailJS contact form and a draggable help chatbot.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "EmailJS"
+      ]
     }
   ],
   "links": [
