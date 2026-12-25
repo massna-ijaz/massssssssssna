@@ -95,7 +95,7 @@
   "projects": [
     {
       "name": "RestoPulse+",
-      "url": "https://github.com/massssssssssna/RestoPluse-",
+      "url": "https://github.com/massssssssssna/RestoPulse",
       "description": "Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant.",
       "language": "TypeScript",
       "tags": [

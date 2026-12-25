@@ -14,7 +14,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
-<a href="https://github.com/massssssssssna/RestoPluse-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="RestoPulse+: Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant. TypeScript"></picture></a>
+<a href="https://github.com/massssssssssna/RestoPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="RestoPulse+: Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant. TypeScript"></picture></a>
 <a href="https://github.com/massssssssssna/Smart-Dine"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="SmartDine AI: Restaurant operations with live kitchen display, inventory accounting and demand forecasts. PLpgSQL"></picture></a>
 
 <a href="https://github.com/massssssssssna/Academic-Research-Assistant-Hybrid-RAG-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Hybrid RAG Assistant: Research chatbot that answers from your PDFs and CSVs and cites its sources. Python"></picture></a>
