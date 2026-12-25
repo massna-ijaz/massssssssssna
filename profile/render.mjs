@@ -123,7 +123,7 @@ function header(t) {
   }
   b = `<g class="noise">${noise}</g>` + b;
   const ty = y0 + rows * step + 50;
-  b += text(x0, ty, cfg.role, { size: 27, fill: t.text, bold: true, cls: 'fade', style: 'animation-delay:2.4s' });
+  b += text(x0, ty, cfg.role, { size: Math.min(27, r1(800 / (cfg.role.length * 0.6))), fill: t.text, bold: true, cls: 'fade', style: 'animation-delay:2.4s' });
   b += text(x0, ty + 38, `${cfg.fullName} · ${cfg.location}`, { size: 22, fill: t.dim, cls: 'fade', style: 'animation-delay:2.6s' });
   const css = `.noise{opacity:.28;animation:noise ${LOOP}s infinite}@keyframes noise{0%,8%{opacity:1}24%,92%{opacity:.28}100%{opacity:1}}`
     + `.lit{animation:lit ${LOOP}s infinite backwards}@keyframes lit{0%{opacity:0}3%,24%{opacity:1;fill:${t.sq[3]}}28%{fill:${t.hot}}33%,88%{opacity:1}92%,100%{opacity:0}}`
