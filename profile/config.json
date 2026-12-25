@@ -1,0 +1,67 @@
+{
+  "username": "massssssssssna",
+  "name": "MASSNA",
+  "fullName": "Massna Ijaz",
+  "role": "AI developer and computer vision researcher",
+  "location": "Phalia, Punjab, Pakistan",
+  "about": [
+    { "message": "build RestoPulse+, a restaurant platform (final year)", "date": "now" },
+    { "message": "research CNN attention for remote sensing images", "date": "2026" },
+    { "message": "finish 12-week AI internship at Zylo Technologies, Lahore", "date": "Sep 2026" },
+    { "message": "publish a review of agentic AI for cyber attack prevention", "date": "2025" },
+    { "message": "start BS Computer Science at University of Gujrat", "date": "Aug 2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Django", "icon": "siDjango" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "LangChain", "icon": "siLangchain" },
+    { "name": "LangGraph", "icon": "siLanggraph" },
+    { "name": "CrewAI", "icon": "siCrewai" },
+    { "name": "Qdrant", "icon": "siQdrant" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Jupyter", "icon": "siJupyter" }
+  ],
+  "projects": [
+    {
+      "name": "RestoPulse+",
+      "url": "https://github.com/massssssssssna/RestoPluse-",
+      "description": "Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant.",
+      "language": "TypeScript",
+      "tags": ["Django", "Next.js", "PostgreSQL"]
+    },
+    {
+      "name": "SmartDine AI",
+      "url": "https://github.com/massssssssssna/Smart-Dine",
+      "description": "Restaurant operations with live kitchen display, inventory accounting and demand forecasts.",
+      "language": "PLpgSQL",
+      "tags": ["FastAPI", "Supabase", "Groq"]
+    },
+    {
+      "name": "Hybrid RAG Assistant",
+      "url": "https://github.com/massssssssssna/Academic-Research-Assistant-Hybrid-RAG-Engine",
+      "description": "Research chatbot that answers from your PDFs and CSVs and cites its sources.",
+      "language": "Python",
+      "tags": ["LangChain", "Qdrant", "BM25"]
+    },
+    {
+      "name": "Graph RAG Explorer",
+      "url": "https://github.com/massssssssssna/graph-rag-explorer",
+      "description": "Builds a knowledge graph from PDFs and answers questions by traversing it.",
+      "language": "Python",
+      "tags": ["Graph RAG", "LLM"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/massssssssssna", "icon": "siGithub" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/massna-ijaz-ba7278398/", "icon": "linkedin" },
+    { "name": "Email", "url": "mailto:massnacreator1322@gmail.com", "icon": "siGmail" }
+  ]
+}
