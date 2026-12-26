@@ -1,5 +1,5 @@
 {
-  "username": "massssssssssna",
+  "username": "massna-ijaz",
   "name": "MASSNA",
   "fullName": "Massna Ijaz",
   "role": "Machine Learning Engineer and Computer Vision Researcher",
@@ -95,7 +95,7 @@
   "projects": [
     {
       "name": "RestoPulse+",
-      "url": "https://github.com/massssssssssna/RestoPulse",
+      "url": "https://github.com/massna-ijaz/RestoPulse",
       "description": "Multi-tenant cloud platform for restaurants: POS, kitchen display, analytics and an AI assistant.",
       "language": "TypeScript",
       "tags": [
@@ -106,7 +106,7 @@
     },
     {
       "name": "SmartDine AI",
-      "url": "https://github.com/massssssssssna/Smart-Dine",
+      "url": "https://github.com/massna-ijaz/Smart-Dine",
       "description": "Restaurant operations with live kitchen display, inventory accounting and demand forecasts.",
       "language": "PLpgSQL",
       "tags": [
@@ -117,7 +117,7 @@
     },
     {
       "name": "Hybrid RAG Assistant",
-      "url": "https://github.com/massssssssssna/Academic-Research-Assistant-Hybrid-RAG-Engine",
+      "url": "https://github.com/massna-ijaz/Academic-Research-Assistant-Hybrid-RAG-Engine",
       "description": "Research chatbot that answers from your PDFs and CSVs and cites its sources.",
       "language": "Python",
       "tags": [
@@ -128,7 +128,7 @@
     },
     {
       "name": "Graph RAG Explorer",
-      "url": "https://github.com/massssssssssna/graph-rag-explorer",
+      "url": "https://github.com/massna-ijaz/graph-rag-explorer",
       "description": "Builds a knowledge graph from PDFs and answers questions by traversing it.",
       "language": "Python",
       "tags": [
@@ -138,7 +138,7 @@
     },
     {
       "name": "Massna Laptop Store",
-      "url": "https://github.com/massssssssssna/massna-laptop-store",
+      "url": "https://github.com/massna-ijaz/massna-laptop-store",
       "description": "Laptop store with brand pages, specs, cart and checkout that saves orders to a database.",
       "language": "JavaScript",
       "tags": [
@@ -149,7 +149,7 @@
     },
     {
       "name": "Wren byTech Store",
-      "url": "https://github.com/massssssssssna/wren-bytech-laptop-store",
+      "url": "https://github.com/massna-ijaz/wren-bytech-laptop-store",
       "description": "Laptop store with cart, checkout, EmailJS contact form and a draggable help chatbot.",
       "language": "JavaScript",
       "tags": [
@@ -162,7 +162,7 @@
   "links": [
     {
       "name": "GitHub",
-      "url": "https://github.com/massssssssssna",
+      "url": "https://github.com/massna-ijaz",
       "icon": "siGithub"
     },
     {
